@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       a8ec94c2-382a-444e-9a85-a2ce2257219f
+:END:
+#+title: 7 GIXS measurement
+
+
+next step: [[id:731e83a6-cf27-438b-958d-224bddcb01fd][8 sample appearance documentation]]

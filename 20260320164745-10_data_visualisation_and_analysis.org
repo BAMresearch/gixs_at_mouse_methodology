@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       8022d0a1-04d5-4ece-8652-b7d9b3d00668
+:END:
+#+title: 10 data visualisation and analysis
+
+next step: [[id:4440b1f6-08be-462c-9b10-478dc04d1582][1 discussion with users]]

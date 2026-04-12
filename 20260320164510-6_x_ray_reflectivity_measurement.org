@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       d63f4189-e556-431a-b075-94f59be60a9c
+:END:
+#+title: 6 X-ray reflectivity measurement
+
+next step: [[id:a8ec94c2-382a-444e-9a85-a2ce2257219f][7 GIXS measurement]]

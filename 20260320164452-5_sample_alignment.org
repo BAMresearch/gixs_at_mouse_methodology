@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID:       809b6e01-60f7-4ea4-82ba-a78fd6d6b72a
+:END:
+#+title: 5 sample alignment
+
+
+
+
+next step: [[id:d63f4189-e556-431a-b075-94f59be60a9c][6 X-ray reflectivity measurement]]

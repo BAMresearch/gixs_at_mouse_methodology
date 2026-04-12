@@ -1,0 +1,11 @@
+:PROPERTIES:
+:ID:       6e52073b-422a-4592-b884-684e21b7a0cb
+:END:
+#+title: 3 sample preparation/shipment and labeling
+
+- samples:
+  + requirements if users prepare samples
+  + sample preparation via spin-coating
+- [[id:85f017d7-0956-450b-905f-2a9df4930e6c][sample labels]]
+
+next step: [[id:c4bb4b97-5eda-43b9-9e3d-a47e5e496ff9][4 instrument configuration and control]]

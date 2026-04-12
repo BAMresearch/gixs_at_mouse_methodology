@@ -1,0 +1,21 @@
+:PROPERTIES:
+:ID:       c4bb4b97-5eda-43b9-9e3d-a47e5e496ff9
+:END:
+#+title: 4 instrument configuration and control
+
+- [[id:c927283a-7b26-4982-bfcb-9a7f57c40635][switch to GISAXS stages]]
+- required services/IOCs
+  + =dectris_eiger= with ROIStat1:1 enabled
+  + =ims=
+  + =newport=
+  + =source_cu=/=source_mo=
+  + Trinamic via =python3.11 . --configfile
+    ~/gi_config_inverted_zheavy.yaml --list-pvs= in
+    =~/IOCs/Trinamic_TMCL_IOC/=
+- ensure all motors are in =~/code/logbook2mouse/protocols/setup.py=
+- program measurements in Logbook_MOUSE:
+  + alignment: parameter samplelength
+  + reflectivity and GISAXS protocols require parameter
+    =alignment_batch= to control the angle of incidence
+
+next step: [[id:809b6e01-60f7-4ea4-82ba-a78fd6d6b72a][5 sample alignment]]
