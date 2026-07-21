@@ -1,0 +1,63 @@
+:PROPERTIES:
+:ID:       e2cbfac6-6a2b-440b-b2a5-5161501aa33a
+:END:
+#+title: spin-coating
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
+
+- available devices:
+  + room 3.414B - Hassan's workhorse
+  + room 4.515 (-> sign in lab logbook!)
+    * new =sps-polos= spin-coater (for which a dispenser exists - Anja
+      has a photo)
+    * older spin-coater for samples like bitumen 
+- how to spin-coating (details for sps-polos device) 
+  + switch on membrane pump
+  + switch on spin-coater
+  + unlock spin-coater 
+  + check correct direction of membrane pump with a glass slide: place
+    glass slide on hole, turn on vacuum 
+  + select or make program
+    * chuck selection: type A
+    * chuck o-ring diameter matching wafer size
+    * rpm: depends on when the solution is added (before or during
+      spinning)
+    * time: depends on the solvent vapor pressure, e.g. toluene: 1
+      minute
+    * acceleration: typical value of 3000 rpm/s; usually: acceleration
+      rate = deceleration rate
+  + place clean wafer onto chuck (clean side up :))
+  + add *always the same* volume of solution
+  + if wafer looks good: glue onto holder 
+- addition of solution before or during spinning:
+  + Doro's method: add about 200 µL solution onto the resting wafer,
+    then spin at 2000 to 4000 rpm
+  + Hassan's method:
+    * first spinning phase: 6500 rpm for 10 s
+    * second spinning phase: 8000 rpm for 50 s
+    * add solution during first phase with pipette tip about 1 mm
+      above the wafer
+    * volume: about 50 µL for 2cm x 2cm wafer
+    * filter solution before - e.g. 0.22 µm PTFE syringe filter
+    * optional (?): annealing in oven 
+    * *Hassan has an Al wafer holder to go onto the chuck for
+      reproducible positioning* -> perhaps make one for 3x3 cm wafers 
+- what to consider:
+  + important variables: *concentration*, rpm and volume
+  + substrate: film formation easier on glass, visual check of film
+    quality easier on silicon
+  + lateral homogeneity: only the enclosed circle in the wafer will be
+    homogeneous, there will be an increase in thickness outside
+  + polymer: minimum film thickness easily obtainable is related to Rg
+  + concentration is the main parameter to control film thickness
+    * starting at 2 wt% recommended, then try below and above 
+  + samples containing particles: avoid agglomeration (-> shadowing
+    effects), if sample splatters off concentration may be changed
+  + many attempts may go wrong, so glueing onto the SEM holder before
+    coating makes no sense
+  + could wet with solvent only before coating with
+    solution/dispersion
+  + Hassan used solvent leaching to wash off loose strands of polymer
+    and annealing in the oven
+
+
