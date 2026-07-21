@@ -5,9 +5,21 @@
 #+hugo_base_dir: ../Software/quartz
 #+hugo_section: 
 
+- preprocessing using [[https://github.com/BAMresearch/MOUSEDataPipeline][MOUSEDataPipeline]] on rundeck
+  + GIXS: job [[https://scicat65.ddnss.de:4443/project/AutoProc_MOUSEData/job/show/b79928ff-a7be-4b1e-813b-c86f2a20b2ed][=GI/preprocess GIXS measurement=]] From raw files to a stacked file ready for processing in DAWN
+  + XRR: job [[https://scicat65.ddnss.de:4443/project/AutoProc_MOUSEData/job/show/b05010c0-31a8-4cfd-8819-928930dbf159][=GI/process reflectivity measurement=]] From raw files to a stacked file containing the reflectivity data
 
-- using [[https://github.com/BAMresearch/MOUSEDataPipeline][MOUSEDataPipeline]].
-  + 
+  Both use the =scan_processing= branch of MOUSEDataPipeline which is
+  at
+  =/vsi-db/Measurements/SAXS002/processingCode/MOUSEDataPipeline_scan_processing/=.
+- processing:
+  + using DAWN (TODO: put on rundeck)
+  + using MoDaCor: under development, requires adjusting the shape of
+    some arrays in the stacked data until stacker configuration is
+    adjusted
+  
+
+
 
 
 next step: [[id:8022d0a1-04d5-4ece-8652-b7d9b3d00668][10 data visualisation and analysis]]
