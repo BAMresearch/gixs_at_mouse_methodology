@@ -3,6 +3,23 @@
 :END:
 #+title: sample labels
 #+hugo_base_dir: ../Software/quartz
-#+hugo_section: 
+#+hugo_section:
+
+- Inkscape file: =/VSI-DB/Instruments/SAXS002/TechnicalDrawings/Kapton_Tape_Stickers/Kreis_Beschriftung.svg=
+
+- Einstellungen Lasercutter/Settings Lasercutter
+
+  1.	Auflösung/Resolution: 500 DPI
+  2.	Auftragstyp/Job Type: Combined
+  3.	Gravieren (Raster Setting)
+    -   Geschwindigkeit/Speed: 45%
+    -	Leistung/Power: 25%
+    -	Richtung/Direction: Bottom-Up
+  4.	Schneiden (Vector Setting):
+    -	Geschwindigkeit/Speed: 50%
+    -	Leistung/Power: 5%
+    -	Automatische Frequenz/Frequency Automatic
+
+      [[./epilogsettings_kapton.png]]
 
 

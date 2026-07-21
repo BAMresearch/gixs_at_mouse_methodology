@@ -10,7 +10,7 @@
   + =dectris_eiger= with ROIStat1:1 enabled
   + =ims=
   + =newport=
-  + =source_cu=/=source_mo=
+  + =source_cu= and/or =source_mo=
   + Trinamic via =python3.11 . --configfile
     ~/gi_config_inverted_zheavy.yaml --list-pvs= in
     =~/IOCs/Trinamic_TMCL_IOC/=

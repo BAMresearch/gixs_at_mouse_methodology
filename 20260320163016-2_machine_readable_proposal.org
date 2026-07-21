@@ -5,6 +5,8 @@
 #+hugo_base_dir: ../Software/quartz
 #+hugo_section: 
 
+- proposal forms are the same as for transmission scattering,
+  =/VSI-DB/Proposals/SAXS002/Proposal_Form_Templates/Project_Form_5.0.xlsx=.
 - have users fill the proposal with estimated/approximate densities
 - note substrate provenience/number if (re-)using one of ours
 
