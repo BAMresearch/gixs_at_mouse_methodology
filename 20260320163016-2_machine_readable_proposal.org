@@ -2,6 +2,8 @@
 :ID:       fc5793ea-4a0b-493a-891e-19f4052fa6ae
 :END:
 #+title: 2 machine-readable proposal
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
 
 - have users fill the proposal with estimated/approximate densities
 - note substrate provenience/number if (re-)using one of ours

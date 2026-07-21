@@ -2,6 +2,8 @@
 :ID:       c4bb4b97-5eda-43b9-9e3d-a47e5e496ff9
 :END:
 #+title: 4 instrument configuration and control
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
 
 - [[id:c927283a-7b26-4982-bfcb-9a7f57c40635][switch to GISAXS stages]]
 - required services/IOCs

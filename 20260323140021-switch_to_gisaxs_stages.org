@@ -2,6 +2,9 @@
 :ID:       c927283a-7b26-4982-bfcb-9a7f57c40635
 :END:
 #+title: switch to GISAXS stages
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
+
 
 1. vent
 2. remove sample holder for transmission experiments

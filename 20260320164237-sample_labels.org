@@ -2,4 +2,7 @@
 :ID:       85f017d7-0956-450b-905f-2a9df4930e6c
 :END:
 #+title: sample labels
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
+
 

@@ -2,6 +2,8 @@
 :ID:       6e52073b-422a-4592-b884-684e21b7a0cb
 :END:
 #+title: 3 sample preparation/shipment and labeling
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
 
 - samples:
   + requirements if users prepare samples
