@@ -20,6 +20,8 @@
     -	Leistung/Power: 5%
     -	Automatische Frequenz/Frequency Automatic
 
-      [[./epilogsettings_kapton.png]]
+      
+      #+caption: Settings for the EPILOG laser cutter to create Kapton tape stickers. 
+      ![[file:./images/epilogsettings_kapton.png][Settings as listed above]]
 
 
