@@ -22,6 +22,6 @@
 
       
       #+caption: Settings for the EPILOG laser cutter to create Kapton tape stickers. 
-      ![[file:./images/epilogsettings_kapton.png][Settings as listed above]]
+      ![[file:ox-hugo/epilogsettings_kapton.png][Settings as listed above]]
 
 
