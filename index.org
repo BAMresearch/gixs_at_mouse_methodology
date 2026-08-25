@@ -7,7 +7,7 @@ Welcome to the documentation of the grazing incidence mode at the MOUSE.
 This page is structured following the typical steps of a grazing incidence experiment at the MOUSE:
 - [[id:4440b1f6-08be-462c-9b10-478dc04d1582][1 discussion with users]]
 - [[id:fc5793ea-4a0b-493a-891e-19f4052fa6ae][2 machine-readable proposal]]
-- [[id:6e52073b-422a-4592-b884-684e21b7a0cb][3 sample preparation/shipment and labeling]]
+- [[id:6e52073b-422a-4592-b884-684e21b7a0cb][3 sample preparation or shipment and labeling]]
 - [[id:c4bb4b97-5eda-43b9-9e3d-a47e5e496ff9][4 instrument configuration and control]]
 - [[id:809b6e01-60f7-4ea4-82ba-a78fd6d6b72a][5 sample alignment]]
 - [[id:d63f4189-e556-431a-b075-94f59be60a9c][6 X-ray reflectivity measurement]]

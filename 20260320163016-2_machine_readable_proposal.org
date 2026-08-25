@@ -10,4 +10,4 @@
 - have users fill the proposal with estimated/approximate densities
 - note substrate provenience/number if (re-)using one of ours
 
-next step: [[id:6e52073b-422a-4592-b884-684e21b7a0cb][3 sample preparation/shipment and labeling]]
+next step: [[id:6e52073b-422a-4592-b884-684e21b7a0cb][3 sample preparation or shipment and labeling]]
