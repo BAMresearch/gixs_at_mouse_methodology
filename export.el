@@ -2,6 +2,10 @@
 ; Posted by nasurogor
 ; Retrieved 2026-08-25, License - CC BY-SA 4.0
 
+;; for newer org-mode not all org files are found automatically
+;; https://github.com/kaushalmodi/ox-hugo/discussions/632
+(setq org-id-extra-files (directory-files-recursively default-directory "\.org$"))
+
 (defvar my/package-archives
   (list
    (cons "melpa-stable" "https://stable.melpa.org/packages/")
