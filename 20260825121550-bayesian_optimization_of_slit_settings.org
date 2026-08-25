@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       5e78c4a0-a792-4966-aa7e-afb5aaa79511
+:END:
+#+title: Bayesian optimization of slit settings
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
+
+* TODO how to use the optimization tool
