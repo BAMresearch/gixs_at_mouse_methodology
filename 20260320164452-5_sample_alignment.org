@@ -5,5 +5,25 @@
 #+hugo_base_dir: ../Software/quartz
 #+hugo_section: 
 
+- position samples on GI1 to GI4.
+  + GI4 is only partly accessible due to the movement range of =ysam=
+    but can be used
+  + ensure SEM holders supporting the samples sit tightly using the screw
+  + slightly grease the SEM holders
+  + orient each sample such that the arrow of the label on the bottom points toward
+    the detector
+  + using gloves, place samples with little force and ensuring not to
+    touch them where the beam will hit
+- prepare alignment rows in =Logbook_MOUSE.xlsx=, noting the sample names
+  | Convert to script | Series date | Proposal number | Sample ID | Instrument Operator | batch number | Instr. Background Date | Instr. Background Batch number | Disp. Background Date | Disp. Background File number | Displaced Volume Correction | Sample thickness | Sample pos | Measurement Protocol  | Processing pipeline file                | Notes             | Est. Measurement time | END OF FIXED SECTION | Protocol keyword-value combination 1 | Protocol keyword-value combination 1 | Protocol keyword-value combination 2 | Protocol keyword-value combination 2 |
+  |                 1 |  2026-05-22 |         2026009 |         9 | ahoerman            |            1 |             2026-05-22 |                              7 |                       |                              |                           1 | 100,0E-6         | Cu GI3     | 20260324_alignment.py | 20250415_standard_absthickness_logq.nxs | HELP on wafer #13 |                 21600 |                      | configuration                        |                                 1023 | samplelength                         |                                   30 |
+- convert to executable script using =logbook2mouse= and run.
+  + Alignment needs to happen before a measurement for all samples,
+    but XRR and GIXS can be programmed into the same script.
+  + duration of alignment is around 1 h per sample
+- realignment is needed if:
+  + the samples were touched
+  + another source is used or
+  + another configuration with a different beam center on the sample is used.
 
 next step: [[id:d63f4189-e556-431a-b075-94f59be60a9c][6 X-ray reflectivity measurement]]
