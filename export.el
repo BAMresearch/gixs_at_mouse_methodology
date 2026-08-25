@@ -8,7 +8,8 @@
    (cons "melpa" "https://melpa.org/packages/")
    (cons "gnu" "https://elpa.gnu.org/packages/")))
 
-(defvar my/packages-to-install '(ox-hugo))
+(defvar my/packages-to-install-vc '("https://github.com/ahoermann/ox-hugo.git"))
+(defvar my/packages-to-install '(tomelr))
 
 (defun my/designate-package-site (site)
   (message "Designating package site %s => %s" (car site) (cdr site))
@@ -18,9 +19,15 @@
   (message "Designating package sites")
   (mapcar #'my/designate-package-site my/package-archives))
 
+
 (defun my/install-package (pkg)
   (message "Installing package %s" pkg)
   (ignore-errors (package-install pkg)))
+
+
+(defun my/install-package-vc (pkg)
+  (message "Installing package %s" pkg)
+  (ignore-errors (package-vc-install pkg)))
 
 (when (locate-library "package")
   (require 'package)
@@ -28,6 +35,8 @@
   (package-initialize)
   (unless package-archive-contents (package-refresh-contents))
   (mapcar #'my/install-package my/packages-to-install))
+
+(mapcar #'my/install-package-vc my/packages-to-install-vc)
 
 (defun my/batch-ox-hugo-file (file)
   (message "Exporting org subtrees to hugo from %s" file)
