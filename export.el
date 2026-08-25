@@ -25,9 +25,21 @@
   (ignore-errors (package-install pkg)))
 
 
+(setq original-y-or-n-p 'y-or-n-p)
+(defalias 'original-y-or-n-p (symbol-function 'y-or-n-p))
+(defun default-yes-sometimes (prompt)
+  (if (or
+       (string-match "Overwrite previous checkout for package" prompt)
+       )
+      t
+    (original-y-or-n-p prompt)))
+(defalias 'yes-or-no-p 'default-yes-sometimes)
+(defalias 'y-or-n-p 'default-yes-sometimes)
+
 (defun my/install-package-vc (pkg)
-  (message "Installing package %s" pkg)
-  (ignore-errors (package-vc-install pkg)))
+    (message "Installing package %s, overwriting latest checkout" pkg)
+    (ignore-errors (package-vc-install pkg))
+  )
 
 (when (locate-library "package")
   (require 'package)
@@ -35,6 +47,7 @@
   (package-initialize)
   (unless package-archive-contents (package-refresh-contents))
   (mapcar #'my/install-package my/packages-to-install))
+
 
 (mapcar #'my/install-package-vc my/packages-to-install-vc)
 
