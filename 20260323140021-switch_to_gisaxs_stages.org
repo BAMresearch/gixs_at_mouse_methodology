@@ -13,6 +13,8 @@
 6. move GISAXS stage to the downstream kinematic feet, reconnect ysam
 7. power newport motor controllers
 8. stop sample-stage related IOCs and restart for GISAXS
+   - =sudo manage-iocs stop newport=
+   - =sudo manage-iocs start newport=
 9. check and if necessary [[id:a5b0d16d-0041-43d7-82d3-a7f364d7ebcc][home stage positions]]
 10. *set detx limit -1*
 11. mount samples
