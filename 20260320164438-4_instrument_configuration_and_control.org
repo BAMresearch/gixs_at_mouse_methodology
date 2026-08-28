@@ -6,14 +6,14 @@
 #+hugo_section: 
 
 - [[id:c927283a-7b26-4982-bfcb-9a7f57c40635][switch to GISAXS stages]]
-- required services/IOCs
+- required services/IOCs (=sudo manage-iocs=)
   + =dectris_eiger= with ROIStat1:1 enabled
   + =ims=
   + =newport=
   + =source_cu= and/or =source_mo=
-  + Trinamic via =python3.11 . --configfile
-    ~/gi_config_inverted_zheavy.yaml --list-pvs= in
-    =~/IOCs/Trinamic_TMCL_IOC/=
+  + =Trinamic_TMCL_IOC=
+    * ensure =mc0:zheavy= and =mc0:zheavy.RBV= agree, if needed run =~/set_motor_calibration.sh mc0:zheavy <RBV>=
+    * if the motor controller was of, the parking position is 1
 - ensure all motors are in =~/code/logbook2mouse/protocols/setup.py=
 - program measurements in Logbook_MOUSE:
   + alignment: parameter samplelength
@@ -24,5 +24,9 @@
   + most are derived from corresponding SAXS configurations (remove
     "0") by removing the beam stop and setting =detz = 45=. 
   + more on [[id:5e78c4a0-a792-4966-aa7e-afb5aaa79511][Bayesian optimization of slit settings]]
+- optional: start scan dashboard in a screen
+  =cd ~/scan-using-epics-ioc/ && . .scanning_env/bin/activate && python scan_dashboard.py=
+  Dashboard ís served to [[http://localhost:8050/][localhost:8050]]
+- after the experiment: [[id:aa8b4e50-ea9d-4c86-ad13-203a350d14d7][switch to SAXS stages]]
 
 next step: [[id:809b6e01-60f7-4ea4-82ba-a78fd6d6b72a][5 sample alignment]]

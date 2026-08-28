@@ -15,6 +15,13 @@ originally developed by Martin Radtke (6.3).
   + select the motors to optimize
   + press "select" on the motors tab
   + start optimization
+
+  #+caption: Motors tab for the optimization tool. Do not forget to press "select". 
+  ![[file:ox-hugo/beam_optimization_screenshot_motors.png][Motors tab of the beam optimization tool.]]
+
+  #+caption: Optimize tab for the optimization tool. 
+  ![[file:ox-hugo/beam_optimization_screenshot_optimization.png][Optimize tab of the beam optimization tool.]]
+  
 - to replace a configuration trigger a measurement after optimization
   and copy the =im_craw.nxs= to
   =~/data/configurations/<configuration_number>.nxs=
@@ -35,3 +42,4 @@ originally developed by Martin Radtke (6.3).
   + further, experimental ways of calculating the cost function can be
     found in branch =experimental_arithmetic=.
 
+  

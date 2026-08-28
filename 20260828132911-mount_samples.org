@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       39c98f07-e215-4a42-94e4-f3ef2c12a1da
+:END:
+#+title: mount samples
+#+hugo_base_dir: ../Software/quartz
+#+hugo_section: 
+
+Position samples on GI1 to GI4.
+- GI4 is only partly accessible due to the movement range of =ysam=
+  but can be used
+- ensure SEM holders supporting the samples sit tightly using the screw
+- slightly grease the SEM holders
+- orient each sample such that the arrow of the label on the bottom points toward
+  the detector
+- using gloves, place samples with little force and ensuring not to
+  touch them where the beam will hit
