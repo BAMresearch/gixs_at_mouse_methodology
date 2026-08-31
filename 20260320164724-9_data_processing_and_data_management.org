@@ -16,8 +16,7 @@
   =/vsi-db/Measurements/SAXS002/processingCode/MOUSEDataPipeline_scan_processing/=.
 - processing:
   + using DAWN (same as for transmission scattering)
-  + using MoDaCor: job [[https://scicat65.ddnss.de:4443/project/AutoProc_MOUSEData/job/show/810cf7a8-4469-4a2f-b18d-fc91e5df95a6][=GI/process GIXS with MoDaCor=]]
-
+  + using MoDaCor: job [[https://scicat65.ddnss.de:4443/project/AutoProc_MOUSEData/job/show/810cf7a8-4469-4a2f-b18d-fc91e5df95a6][=GI/process GIXS with MoDaCor=]] using branch =gi_geometry= 
 #+caption: mermaid diagram
 ![[file:ox-hugo/mermaidflow.png][Mermaid diagram of the processing pipeline]]
 
