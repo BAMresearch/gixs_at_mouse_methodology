@@ -1,9 +1,4 @@
-:PROPERTIES:
-:ID:       c927283a-7b26-4982-bfcb-9a7f57c40635
-:END:
-#+title: switch to GISAXS stages
-#+hugo_base_dir: ../Software/quartz
-#+hugo_section: 
+# switch to GISAXS stages
 
 1. vent
 2. remove sample holder for transmission experiments
@@ -15,8 +10,8 @@
 8. stop sample-stage related IOCs and restart for GISAXS
    - =sudo manage-iocs stop newport=
    - =sudo manage-iocs start newport=
-9. [[id:a5b0d16d-0041-43d7-82d3-a7f364d7ebcc][home stage positions]]
+9. [home stage positions]("20260825102912-home_stage_positions")
 10. *set detx limit -1*
     =caproto-put ims:detx.LLM -1= from -170
-11. [[id:39c98f07-e215-4a42-94e4-f3ef2c12a1da][mount samples]]
+11. [mount samples]("20260828132911-mount_samples")
 12. evacuate

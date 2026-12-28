@@ -1,13 +1,8 @@
-:PROPERTIES:
-:ID:       731e83a6-cf27-438b-958d-224bddcb01fd
-:END:
-#+title: 8 sample appearance documentation
-#+hugo_base_dir: ../Software/quartz
-#+hugo_section: 
+# 8. sample appearance documentation
 
 This work is unfinished and not ready for regular use, in particular
 hardware components and integration into the measurement routine are missing.
 
-Some details are available in the [[file:ox-hugo/mouse_reflection_methodology.pdf][MOUSE methodology paper draft]].
+Some details are available in the [MOUSE methodology paper draft](ox-hugo/mouse_reflection_methodology.pdf).
 
-next step: [[id:1785aa9f-6e3e-44d4-95cf-aa0dda8ffe34][9 data processing and data management]]
+next step: [9 data processing and data management]("20260320164724-9_data_processing_and_data_management")

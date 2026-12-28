@@ -1,10 +1,4 @@
-:PROPERTIES:
-:ID:       d63f4189-e556-431a-b075-94f59be60a9c
-:END:
-#+title: 6 X-ray reflectivity measurement
-#+hugo_base_dir: ../Software/quartz
-#+hugo_section:
-#+options: tex:t
+# 6. X-ray reflectivity measurement
 
 - by default we measure from @@html:$0.6^{\circ}$@@ to
   @@html:$0.1^{\circ}$@@ angle of incidence, using 101 points of 1 s
@@ -19,4 +13,4 @@
 
   =alignment_batch= references the batch this sample was aligned in.
 
-next step: [[id:a8ec94c2-382a-444e-9a85-a2ce2257219f][7 GIXS measurement]]
+next step: [7 GIXS measurement]("20260320164523-7_gixs_measurement")
