@@ -13,4 +13,4 @@
 
   `alignment_batch` references the batch this sample was aligned in.
 
-next step: [7 GIXS measurement]("20260320164523-7_gixs_measurement")
+next step: [7 GIXS measurement](20260320164523-7_gixs_measurement.md)

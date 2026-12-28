@@ -1,6 +1,6 @@
 # 4. instrument configuration and control
 
-- [switch to GISAXS stages]("20260323140021-switch_to_gisaxs_stages")
+- [switch to GISAXS stages](20260323140021-switch_to_gisaxs_stages.md)
 - required services/IOCs (`sudo manage-iocs`)
   + `dectris_eiger` with ROIStat1:1 enabled
   + `ims`
@@ -18,7 +18,7 @@
   + numbers begin with "10" (Cu) or "20" (Mo)
   + most are derived from corresponding SAXS configurations (remove
     "0") by removing the beam stop and setting =detz = 45=. 
-  + more on [Bayesian optimization of slit settings]("20260825121550-bayesian_optimization_of_slit_settings")
+  + more on [Bayesian optimization of slit settings](20260825121550-bayesian_optimization_of_slit_settings.md)
 - SD calibration:
   + example logbook lines for the measurement:
     | Convert to script | Series date | Proposal number | Sample ID | Instrument Operator | batch number | Instr. Background Date | Instr. Background Batch number | Disp. Background Date | Disp. Background File number | Displaced Volume Correction | Sample thickness | Sample pos | Measurement Protocol         | Processing pipeline file | Notes                     | Est. Measurement time | END OF FIXED SECTION | Protocol keyword-value combination 1 | Protocol keyword-value combination 1 | Protocol keyword-value combination 2 | Protocol keyword-value combination 2 | Protocol keyword-value combination 3 | Protocol keyword-value combination 3 | Protocol keyword-value combination 4 | Protocol keyword-value combination 4 |
@@ -33,6 +33,6 @@
 - optional: start scan dashboard in a screen
   `cd ~/scan-using-epics-ioc/ && . .scanning_env/bin/activate && python scan_dashboard.py`
   Dashboard is served to [localhost:8050](http://localhost:8050/)
-- after the experiment: [switch to SAXS stages]("20260828113523-switch_to_saxs_stages")
+- after the experiment: [switch to SAXS stages](20260828113523-switch_to_saxs_stages.md)
 
-next step: [5 sample alignment]("20260320164452-5_sample_alignment")
+next step: [5 sample alignment](20260320164452-5_sample_alignment.md)

@@ -19,8 +19,8 @@ Additional information is found here:
 
 ## Credits
 
-**Original author:** [Anja F. Hörmann](https://orcid.org/0000-0001-9033-5821)
-**Editor:** [Ingo Breßler](https://orcid.org/0000-0002-2012-0056)
+- **Original author:** [Anja F. Hörmann](https://orcid.org/0000-0001-9033-5821)
+- **Editor:** [Ingo Breßler](https://orcid.org/0000-0002-2012-0056)
 
 This content was originally written by Anja F. Hörmann for an internal Quartz repository.
-It was edited and published here by Ingo Breßler in December 2026 and documented by GIT, please see the commit history for details.
+It was edited and published here by Ingo Breßler in December 2026 and documented in GIT version control. Please see the commit history for details.

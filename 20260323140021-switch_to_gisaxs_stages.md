@@ -10,8 +10,8 @@
 8. stop sample-stage related IOCs and restart for GISAXS
    - `sudo manage-iocs stop newport`
    - `sudo manage-iocs start newport`
-9. [home stage positions]("20260825102912-home_stage_positions")
+9. [home stage positions](20260825102912-home_stage_positions.md)
 10. *set detx limit -1*
     `caproto-put ims:detx.LLM -1` from -170
-11. [mount samples]("20260828132911-mount_samples")
+11. [mount samples](20260828132911-mount_samples.md)
 12. evacuate

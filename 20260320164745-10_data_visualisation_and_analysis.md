@@ -8,5 +8,5 @@
   + with SAS analysis software (horizontal cuts)
   + by any peak-finding algorithm (vertical cuts)
 
-next step: [1 discussion with users]("20260320162651-1_discussion_with_users")
+next step: [1 discussion with users](20260320162651-1_discussion_with_users.md)
 

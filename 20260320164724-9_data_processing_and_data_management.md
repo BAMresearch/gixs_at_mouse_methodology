@@ -17,4 +17,4 @@
 ![Mermaid diagram of the processing pipeline](/img/mermaidflow.png)
 caption: mermaid diagram
 
-next step: [10 data visualisation and analysis]("20260320164745-10_data_visualisation_and_analysis")
+next step: [10 data visualisation and analysis](20260320164745-10_data_visualisation_and_analysis.md)
