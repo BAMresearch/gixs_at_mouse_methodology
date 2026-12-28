@@ -37,7 +37,7 @@
   + analysis using =https://github.com/ahoermann/sd-calibration-gi.git=, job on Rundeck: [[https://scicat65.ddnss.de:4443/project/AutoProc_MOUSEData/job/show/8759ae70-4d8e-441a-9c62-e66a6aae2a11][GI/SD calibration]]
 - optional: start scan dashboard in a screen
   =cd ~/scan-using-epics-ioc/ && . .scanning_env/bin/activate && python scan_dashboard.py=
-  Dashboard ís served to [[http://localhost:8050/][localhost:8050]]
+  Dashboard is served to [[http://localhost:8050/][localhost:8050]]
 - after the experiment: [[id:aa8b4e50-ea9d-4c86-ad13-203a350d14d7][switch to SAXS stages]]
 
 next step: [[id:809b6e01-60f7-4ea4-82ba-a78fd6d6b72a][5 sample alignment]]
