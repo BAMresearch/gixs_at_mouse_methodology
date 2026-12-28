@@ -13,8 +13,7 @@
   + using DAWN (same as for transmission scattering)
   + using MoDaCor: job [`GI/process GIXS with MoDaCor`](rundeck.host/project/AutoProc_MOUSEData/job/show/810cf7a8-4469-4a2f-b18d-fc91e5df95a6) using branch =gi_geometry=
 
-
+mermaid diagram:
 ![Mermaid diagram of the processing pipeline](/img/mermaidflow.png)
-caption: mermaid diagram
 
 next step: [10 data visualisation and analysis](20260320164745-10_data_visualisation_and_analysis.md)

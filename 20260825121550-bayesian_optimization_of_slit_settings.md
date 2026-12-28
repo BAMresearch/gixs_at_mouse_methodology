@@ -24,10 +24,10 @@ originally developed by Martin Radtke (6.3).
   rails, beam positions were measured at different distances using the
   same collimation
   (`~/code/logbook2mouse/beam_positions_same_collimation.csv`,
-    <span class="timestamp-wrapper"><span class="timestamp">[2024-12-06 Fri]</span></span>). Starting from the beam position at =detx=950=,
+    <span class="timestamp-wrapper"><span class="timestamp">[2024-12-06 Fri]</span></span>). Starting from the beam position at `detx = 950`,
   targets for the beam position at different distances are stored in
-  (`~/code/logbook2mouse/beam_positions_targets.csv`
-    (<span class="timestamp-wrapper"><span class="timestamp">[2024-12-06 Fri]</span></span>).
+  (`~/code/logbook2mouse/beam_positions_targets.csv`,
+    <span class="timestamp-wrapper"><span class="timestamp">[2024-12-06 Fri]</span></span>).
 - note on arithmetic behavior:
   + `subtract` produces high intensity but not a very clean beam
   + `divide` can produce reasonable intensity if the `cosmic-outside`
